@@ -80,6 +80,14 @@
             "images": [
                 { "name": "HTYTextField1.gif" }
             ]
+        },
+        {
+            "name": "swiftui-messaging-ui",
+            "author": "FluidGroup",
+            "url": "https://github.com/FluidGroup/swiftui-messaging-ui",
+            "license": "Apache v2",
+            "language": "Swift",
+            "images": []
         }
     ]
 }
